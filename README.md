@@ -1,8 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anuj Mishra - 3D Developer Portfolio
 
-## Getting Started
+Welcome to my 3D Developer Portfolio! This project showcases my skills and backend/frontend expertise utilizing modern web technologies. 
 
-First, run the development server:
+## 🚀 Features
+
+- **Interactive 3D Elements:** Built with [React Three Fiber](https://docs.pmnd.rs/react-three-fiber/getting-started/introduction) and Three.js.
+- **Smooth Animations:** Powered by [GSAP](https://gsap.com/) (GreenSock Animation Platform) and Framer Motion.
+- **Modern Tech Stack:** Developed using Next.js 15, React 19, and Tailwind CSS v4.
+- **Responsive Design:** Optimized for both desktop and mobile viewing experiences.
+- **Performance Optimized:** Includes smooth scrolling with Lenis and loading screens.
+- **State Management:** Utilizes Zustand for lightweight and fast global state management.
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Library:** React 19
+- **Styling:** Tailwind CSS v4, Lucide React
+- **3D Graphics:** Three.js, React Three Fiber, React Three Drei
+- **Animations:** GSAP, Framer Motion
+- **Scrolling:** Lenis
+
+## 📦 Getting Started
+
+First, clone the repository and install the dependencies:
+
+```bash
+git clone https://github.com/Captainanujm/Anuj_Portfolio.git
+cd Anuj_Portfolio
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
@@ -10,27 +42,16 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/` - Next.js App Router pages and layouts.
+- `src/components/` - React components including specifically the `3d/` subfolder for Three.js elements (HeroScene, ParticleField, SkillsOrbit, etc.).
+- `public/` - Static assets.
 
-## Learn More
+## 🌐 Deployment
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project can be easily deployed on [Vercel](https://vercel.com/), the creators of Next.js. For more details on deployment, check out the [Next.js documentation](https://nextjs.org/docs/app/building-your-application/deploying).
